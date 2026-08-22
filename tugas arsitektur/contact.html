@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact - Portofolio Kreatif</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="page-wrapper" id="pageWrapper">
+        
+        <!-- NAVIGASI -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="home.html">[RH]</a>
+                    <span class="logo-dot"></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="home.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="experience.html" class="nav-link">Experience</a></li>
+                  
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ========== CONTACT - CANVA STYLE ========== -->
+        <main class="page-content">
+            <section class="contact-canva">
+                
+                <!-- BACKGROUND SHAPE -->
+                <div class="ct-canva-bg">
+                    <div class="ct-shape ct-shape-1"></div>
+                    <div class="ct-shape ct-shape-2"></div>
+                    <div class="ct-line ct-line-1"></div>
+                </div>
+                
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-tag">Kontak</span>
+                        <h2 class="section-title">Mari <span class="highlight">Terhubung</span></h2>
+                        <p class="section-sub">Saya selalu senang bertemu teman baru</p>
+                    </div>
+                    
+                    <div class="contact-canva-grid">
+                        <div class="contact-canva-info">
+                            <h3>Mari Berkenalan!</h3>
+                            <p>Jika kamu ingin berteman atau sekadar ngobrol santai, jangan ragu untuk menghubungi saya</p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method" data-delay="0">
+                                    <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                                    <div>
+                                        <h4>Email</h4>
+                                        <p>rahmat9ix2@gmail.com</p>
+                                        <span><i class="fas fa-clock"></i> Respon dalam 24 jam</span>
+                                    </div>
+                                </div>
+                                <div class="contact-method" data-delay="100">
+                                    <div class="method-icon"><i class="fas fa-phone"></i></div>
+                                    <div>
+                                        <h4>Telepon / WhatsApp</h4>
+                                        <p>+62 88708470392</p>
+                                        <span><i class="fas fa-clock"></i> 09:00 - 18:00 WIB</span>
+                                    </div>
+                                </div>
+                                <div class="contact-method" data-delay="200">
+                                    <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                    <div>
+                                        <h4>Lokasi</h4>
+                                        <p>Medan, Indonesia</p>
+                                        <span><i class="fas fa-globe"></i> Tersedia remote work</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-social">
+                                <a href="#" class="social-icon" data-tooltip="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/rhmtnst" class="social-icon" data-tooltip="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.instagram.com/rhmtnst_?igsi=dTE1cm5mbGswOTB5" class="social-icon" data-tooltip="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://wa.me/qr/GEDF65B33XNVA1" class="social-icon" data-tooltip="WhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-canva-form">
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label><i class="fas fa-user"></i> Nama Lengkap</label>
+                                    <input type="text" placeholder="Masukkan nama Anda" required />
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fas fa-envelope"></i> Alamat Email</label>
+                                    <input type="email" placeholder="Masukkan email Anda" required />
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fas fa-tag"></i> Subjek</label>
+                                    <input type="text" placeholder="Subjek pesan" required />
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fas fa-comment"></i> Pesan</label>
+                                    <textarea placeholder="Tulis pesan Anda di sini..." rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Kirim Pesan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Page Indicator -->
+        <div class="page-indicator">
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot active"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

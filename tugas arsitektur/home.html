@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Home - Portofolio Kreatif</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <div class="page-wrapper" id="pageWrapper">
+        
+        <!-- NAVIGASI GLASSMORPHISM -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                <a href="home.html">[RH]</a>
+                    <span class="logo-dot"></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="home.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="experience.html" class="nav-link">Experience</a></li>
+
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION - ASIMETRIS & WAW -->
+        <main class="page-content">
+            <section class="hero">
+                <!-- Elemen Dekoratif -->
+                <div class="hero-shapes">
+                    <div class="hero-shape shape-circle-1"></div>
+                    <div class="hero-shape shape-circle-2"></div>
+                    <div class="hero-shape shape-square-1"></div>
+                    <div class="hero-shape shape-dots-1"></div>
+                </div>
+                
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <div class="hero-badge">
+                                <span class="badge-dot"></span>
+                                Tersedia untuk Kolaborasi
+                            </div>
+                            
+                            <h1 class="hero-title">
+                                <span class="greeting">Halo, Saya</span>
+                                <span class="name">Rahmat Hamonangan Nasution</span>
+                            </h1>
+                            
+                            <div class="hero-typing">
+                                <span class="typing-text" id="typingText"></span>
+                                <span class="typing-cursor">|</span>
+                            </div>
+                            
+                            <p class="hero-desc">
+                                 Saya adalah anak ke-2 dari 3 bersaudara, lahir dan besar di Medan. 
+    Saya memulai pendidikan di MIS AL-Hidayah, melanjutkan ke MTsN 1 medan, 
+    dan lanjut pendidikan di SMK Negeri 1 Patumbak. Dan sekarang sedang menempuh pendidikan tinggi di Unimed.
+    Saya memiliki ketertarikan besar di dunia Social Media dan desain.
+                            </p>
+                            
+                            <div class="hero-buttons">
+                                <a href="contact.html" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Hubungi Saya
+                                </a>
+                                <a href="about.html" class="btn btn-secondary">
+                                    <i class="fas fa-user"></i>
+                                    Tentang Saya
+                                </a>
+                            </div>
+                            
+                            <div class="hero-social">
+                                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/rhmtnst" class="social-icon"><i class="fab fa-github"></i></a>
+                                <a href="https://www.instagram.com/rhmtnst_?igsi=dTE1cm5mbGswOTB5" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-visual">
+                            <div class="profile-wrapper">
+                                <!-- Bingkai Unik dengan Clip-Path -->
+                                <div class="profile-frame">
+                                    <div class="profile-image">
+                                        <img src="assets/images/organisasi2.jpeg" alt="Foto Profil" />
+                                    </div>
+                                </div>
+                                
+                                <!-- Ring Dekorasi -->
+                                <div class="profile-ring"></div>
+                                <div class="profile-ring ring-2"></div>
+                                
+                                <!-- Floating Badge -->
+                                <div class="floating-badge badge-1">
+                                    <i class="fas fa-code"></i>
+                                    <span>Web Dev</span>
+                                </div>
+                                <div class="floating-badge badge-2">
+                                    <i class="fas fa-paint-brush"></i>
+                                    <span>UI/UX</span>
+                                </div>
+                                <div class="floating-badge badge-3">
+                                    <i class="fas fa-robot"></i>
+                                    <span>AI Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="scroll-line">
+                        <div class="scroll-dot"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PAGE INDICATOR -->
+        <div class="page-indicator">
+            <span class="page-dot active"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+            <span class="page-dot"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
